@@ -28,9 +28,6 @@ src/
 ├── import_data.py
 ├── queries.py
 └── main.py
-
-simplemaps_uszips_basicv1.94/
-└── uszips.csv
 ```
 
 ### Files

@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+simplemaps_uszips_basicv1.94/
+simplemaps_uszips_basicv1.94.zip
